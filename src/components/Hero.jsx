@@ -109,8 +109,8 @@ export default function Hero() {
             <div className="relative aspect-square rounded-full bg-gradient-to-br from-blue-400 via-blue-600 to-violet-600 p-[3px] shadow-[0_0_60px_rgba(59,130,246,0.2)]">
               <div className="h-full w-full overflow-hidden rounded-full bg-white p-2 dark:bg-gray-950">
                 <img
-                  src="/profile.jpeg"
-                  alt="Portrait of Roysmith Bukamu"
+                  src="/roysmith-bukamu.jpeg"
+                  alt="Roysmith Bukamu, Software Engineer"
                   fetchPriority="high"
                   className="h-full w-full rounded-full object-cover object-center transition duration-700 hover:scale-105"
                 />
