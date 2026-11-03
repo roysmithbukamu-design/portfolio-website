@@ -20,6 +20,8 @@ import {
   SiMongodb,
   SiFramer,
   SiVercel,
+  SiNextdotjs,
+  SiTypescript,
 } from "react-icons/si";
 
 const skillGroups = [
@@ -35,6 +37,7 @@ const skillGroups = [
       { name: "C", icon: <SiC />, level: "Practised" },
       { name: "C++", icon: <SiCplusplus />, level: "Building skills" },
       { name: "SQL", icon: <SiMysql />, level: "Foundational" },
+      { name: "TypeScript", icon: <SiTypescript />, level: "Learning" },
     ],
   },
   {
@@ -47,6 +50,7 @@ const skillGroups = [
       { name: "Tailwind CSS", icon: <SiTailwindcss />, level: "Practised" },
       { name: "Framer Motion", icon: <SiFramer />, level: "Practised" },
       { name: "Express.js", icon: <SiExpress />, level: "Basic" },
+      { name: "Next.js", icon: <SiNextdotjs />, level: "Learning" },
     ],
   },
   {
@@ -141,7 +145,7 @@ export default function Skills() {
 
           <h2 className="mt-6 text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl">
             Technologies Behind{" "}
-            <span className="bg-gradient-to-r from-blue-500 via-cyan-500 to-violet-500 bg-clip-text text-transparent dark:from-blue-400 dark:via-cyan-300 dark:to-violet-400">
+            <span className="bg-linear-to-r from-blue-500 via-cyan-500 to-violet-500 bg-clip-text text-transparent dark:from-blue-400 dark:via-cyan-300 dark:to-violet-400">
               My Work
             </span>
           </h2>
@@ -164,9 +168,9 @@ export default function Skills() {
             <motion.article
               key={group.number}
               variants={cardVariants}
-              className="group relative overflow-hidden rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-colors duration-300 hover:border-blue-400/50 hover:shadow-lg hover:shadow-blue-500/5 dark:border-white/10 dark:bg-white/[0.035] dark:hover:bg-white/[0.055] sm:p-7"
+              className="group relative overflow-hidden rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-colors duration-300 hover:border-blue-400/50 hover:shadow-lg hover:shadow-blue-500/5 dark:border-white/10 dark:bg-white/[0.035] dark:hover:bg-white/5.5 sm:p-7"
             >
-              <div className="absolute left-0 top-0 h-1 w-full origin-left scale-x-0 bg-gradient-to-r from-blue-500 to-violet-500 transition-transform duration-300 group-hover:scale-x-100" />
+              <div className="absolute left-0 top-0 h-1 w-full origin-left scale-x-0 bg-linear-to-r from-blue-500 to-violet-500 transition-transform duration-300 group-hover:scale-x-100" />
 
               <div className="mb-5 flex items-start justify-between gap-3">
                 <div>
@@ -276,7 +280,7 @@ export default function Skills() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.6 }}
-          className="mt-14 rounded-2xl border border-blue-400/20 bg-gradient-to-r from-blue-100/70 via-white to-violet-100/70 p-6 text-center transition-colors duration-300 dark:border-blue-400/15 dark:from-blue-500/[0.08] dark:via-transparent dark:to-violet-500/[0.08] md:p-8"
+          className="mt-14 rounded-2xl border border-blue-400/20 bg-linear-to-r from-blue-100/70 via-white to-violet-100/70 p-6 text-center transition-colors duration-300 dark:border-blue-400/15 dark:from-blue-500/8 dark:via-transparent dark:to-violet-500/8 md:p-8"
         >
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-700 dark:text-blue-300">
             Always Learning

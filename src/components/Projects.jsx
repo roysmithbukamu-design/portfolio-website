@@ -12,6 +12,7 @@ import {
   FaCode,
   FaVial,
   FaTools,
+  FaChurch
 } from "react-icons/fa";
 
 const projects = [
@@ -44,11 +45,21 @@ const projects = [
     status: "Completed",
     description:
       "A responsive developer portfolio built with React and Tailwind CSS. Framer Motion adds smooth transitions and interactive details while the site showcases my skills, projects, and developer journey.",
-    tech: ["React", "Tailwind CSS", "Framer Motion"],
+    tech: ["React", "Tailwind CSS", "Framer Motion", "JavaScript"],
     github:
       "https://github.com/roysmithbukamu-design/portfolio-website",
     demo: "https://roysmithdev.vercel.app",
   },
+  {
+  title: "Deliverance Church International – Lungai",
+  icon: <FaChurch />,
+  status: "Completed",
+  description:
+    "A modern, responsive church website developed to establish a strong digital presence and improve communication with the church community. It provides visitors with an accessible platform to explore church information, ministries, leadership, events, and other church activities.",
+  tech: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
+  github: null,
+  demo: "https://dclungai.vercel.app",
+},
   {
     title: "AI Chatbot",
     icon: <FaRobot />,
@@ -123,7 +134,7 @@ function SdlcProgress() {
       </div>
 
       <div className="mb-6 h-1.5 overflow-hidden rounded-full bg-slate-200 dark:bg-white/10">
-        <div className="h-full w-1/5 rounded-full bg-gradient-to-r from-blue-500 to-violet-500" />
+        <div className="h-full w-1/5 rounded-full bg-linear-to-r from-blue-500 to-violet-500" />
       </div>
 
       <div className="space-y-5">
@@ -137,7 +148,7 @@ function SdlcProgress() {
                   className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border ${
                     isCurrent
                       ? "border-blue-400/40 bg-blue-500/15 text-blue-600 dark:text-blue-400"
-                      : "border-slate-200 bg-white text-slate-400 dark:border-white/10 dark:bg-white/[0.03] dark:text-gray-500"
+                      : "border-slate-200 bg-white text-slate-400 dark:border-white/10 dark:bg-white/3 dark:text-gray-500"
                   }`}
                 >
                   {isCurrent ? (
@@ -213,12 +224,13 @@ export default function Projects() {
             </span>
           </h2>
 
-          <div className="mt-5 h-1 w-20 rounded-full bg-gradient-to-r from-blue-500 to-violet-500" />
+          <div className="mt-5 h-1 w-20 rounded-full bg-linear-to-r from-blue-500 to-violet-500" />
 
           <p className="mt-6 max-w-2xl text-base leading-8 text-slate-600 dark:text-gray-400 sm:text-lg">
-            A collection of projects reflecting my growth in programming, web
-            development, and software engineering — from foundational
-            applications to a structured, research-driven SDLC project.
+              A collection of projects reflecting my growth in programming,
+              web development, and software engineering — from foundational
+              applications and deployed web platforms to a structured,
+              research-driven SDLC project.
           </p>
         </div>
 
@@ -231,7 +243,7 @@ export default function Projects() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.1 }}
               transition={{ duration: 0.5, delay: index * 0.08 }}
-              className="group flex h-full flex-col rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-blue-500/40 hover:shadow-[0_12px_40px_rgba(59,130,246,0.08)] dark:border-white/10 dark:bg-white/[0.035] dark:hover:bg-white/[0.05] sm:p-8"
+              className="group flex h-full flex-col rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-blue-500/40 hover:shadow-[0_12px_40px_rgba(59,130,246,0.08)] dark:border-white/10 dark:bg-white/[0.035] dark:hover:bg-white/5 sm:p-8"
             >
               {/* Card header */}
               <div className="mb-5 flex items-start gap-4">
@@ -240,7 +252,7 @@ export default function Projects() {
                 </div>
 
                 <div className="min-w-0 flex-1">
-                  <h3 className="break-words text-xl font-bold leading-snug text-slate-900 dark:text-white sm:text-2xl">
+                  <h3 className="wrap-break-word text-xl font-bold leading-snug text-slate-900 dark:text-white sm:text-2xl">
                     {project.title}
                   </h3>
 
@@ -272,7 +284,7 @@ export default function Projects() {
                   {project.tech.map((technology) => (
                     <span
                       key={technology}
-                      className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs text-slate-700 dark:border-white/10 dark:bg-white/[0.04] dark:text-gray-300"
+                      className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs text-slate-700 dark:border-white/10 dark:bg-white/4 dark:text-gray-300"
                     >
                       {technology}
                     </span>
