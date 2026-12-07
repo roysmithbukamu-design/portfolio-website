@@ -69,7 +69,7 @@ export default function Contact() {
       description: "Connect professionally",
       href: "https://www.linkedin.com/in/roysmith-bukamu-517b38408",
       icon: FaLinkedin,
-      hover: "hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400",
+      hover: "hover:border-emerald-500 hover:text-emerald-600 dark:hover:text-emerald-400",
     },
     {
       name: "Email",
@@ -102,18 +102,18 @@ export default function Contact() {
   ];
 
   const fieldClass =
-    "w-full rounded-xl border border-slate-200 bg-white px-4 py-3.5 text-slate-900 placeholder:text-slate-400 outline-none transition focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10 dark:border-white/10 dark:bg-[#080B12] dark:text-white dark:placeholder:text-slate-500 dark:focus:border-blue-400 dark:focus:ring-blue-400/10";
+    "w-full rounded-xl border border-slate-200 bg-white px-4 py-3.5 text-slate-900 placeholder:text-slate-400 outline-none transition focus:border-emerald-500 focus:ring-4 focus:ring-emerald-500/10 dark:border-white/10 dark:bg-[#10271c] dark:text-white dark:placeholder:text-slate-500 dark:focus:border-emerald-400 dark:focus:ring-emerald-400/10";
 
   return (
     <section
       id="contact"
       aria-labelledby="contact-heading"
-      className="scroll-mt-24 bg-slate-50 px-5 py-24 text-slate-900 transition-colors duration-300 sm:px-8 sm:py-28 dark:bg-[#0a0a0a] dark:text-white"
+      className="scroll-mt-24 bg-[#f7f6f0] px-5 py-24 text-slate-900 transition-colors duration-300 sm:px-8 sm:py-28 dark:bg-[#10271c] dark:text-white"
     >
       <div className="mx-auto max-w-6xl">
         {/* Section heading */}
         <div className="mb-14">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-blue-600 dark:text-blue-400">
+          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-emerald-600 dark:text-emerald-400">
             Get in touch
           </p>
 
@@ -122,7 +122,7 @@ export default function Contact() {
             className="text-4xl font-bold tracking-tight sm:text-5xl"
           >
             Contact Me
-            <span className="text-blue-600 dark:text-blue-400">.</span>
+            <span className="text-emerald-600 dark:text-emerald-400">.</span>
           </h2>
 
           <p className="mt-5 max-w-2xl text-base leading-7 text-slate-600 dark:text-slate-400 sm:text-lg">
@@ -136,7 +136,7 @@ export default function Contact() {
           <div className="relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-7 sm:p-9 dark:border-white/10 dark:bg-white/[0.04]">
             <div
               aria-hidden="true"
-              className="absolute -right-16 -top-16 h-48 w-48 rounded-full bg-blue-500/10 blur-3xl"
+              className="absolute -right-16 -top-16 h-48 w-48 rounded-full bg-emerald-500/10 blur-3xl"
             />
 
             <div className="relative">
@@ -166,9 +166,9 @@ export default function Contact() {
             <div className="space-y-5">
               <a
                 href="mailto:roysmithbukamu@gmail.com"
-                className="group flex items-start gap-4 rounded-xl outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+                className="group flex items-start gap-4 rounded-xl outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
               >
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-400">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
                   <FaEnvelope size={18} aria-hidden="true" />
                 </span>
 
@@ -176,7 +176,7 @@ export default function Contact() {
                   <span className="block text-sm text-slate-500 dark:text-slate-400">
                     Email
                   </span>
-                  <span className="mt-1 block break-all font-medium transition-colors group-hover:text-blue-600 dark:group-hover:text-blue-400">
+                  <span className="mt-1 block break-all font-medium transition-colors group-hover:text-emerald-600 dark:group-hover:text-emerald-400">
                     roysmithbukamu@gmail.com
                   </span>
                 </span>
@@ -186,7 +186,7 @@ export default function Contact() {
                 href="https://wa.me/254708440360"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex items-start gap-4 rounded-xl outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+                className="group flex items-start gap-4 rounded-xl outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
               >
                 <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-green-500/10 text-green-600 dark:text-green-400">
                   <FaWhatsapp size={20} aria-hidden="true" />
@@ -203,7 +203,7 @@ export default function Contact() {
               </a>
 
               <div className="flex items-start gap-4">
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-violet-500/10 text-violet-600 dark:text-violet-400">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400">
                   <FaLocationDot size={18} aria-hidden="true" />
                 </span>
 
@@ -245,7 +245,7 @@ export default function Contact() {
                       ? undefined
                       : "noopener noreferrer"
                   }
-                  className={`group flex items-center gap-4 rounded-2xl border border-slate-200 bg-white p-5 transition duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-slate-900/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 dark:border-white/10 dark:bg-white/[0.03] dark:hover:shadow-black/20 ${social.hover}`}
+                  className={`group flex items-center gap-4 rounded-2xl border border-slate-200 bg-white p-5 transition duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-slate-900/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:border-white/10 dark:bg-white/[0.03] dark:hover:shadow-black/20 ${social.hover}`}
                 >
                   <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-slate-100 transition-colors group-hover:bg-current/5 dark:bg-white/[0.06]">
                     <Icon size={24} aria-hidden="true" />
@@ -274,7 +274,7 @@ export default function Contact() {
         {/* Message form */}
         <div className="grid gap-8 overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 sm:p-9 lg:grid-cols-[0.8fr_1.2fr] lg:gap-12 lg:p-12 dark:border-white/10 dark:bg-white/[0.04]">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.18em] text-blue-600 dark:text-blue-400">
+            <p className="text-sm font-semibold uppercase tracking-[0.18em] text-emerald-600 dark:text-emerald-400">
               Send an enquiry
             </p>
 
@@ -384,7 +384,7 @@ export default function Contact() {
             <button
               type="submit"
               disabled={isSending}
-              className="inline-flex w-full items-center justify-center gap-3 rounded-xl bg-blue-600 px-6 py-4 font-semibold text-white transition hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-500/30 disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
+              className="inline-flex w-full items-center justify-center gap-3 rounded-xl bg-emerald-600 px-6 py-4 font-semibold text-white transition hover:bg-emerald-700 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-emerald-500/30 disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
             >
               {isSending ? (
                 <>
