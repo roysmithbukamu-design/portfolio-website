@@ -75,19 +75,11 @@ export default function Hero() {
           <div className="relative mx-auto w-full max-w-[260px] sm:max-w-[320px] lg:max-w-[380px]">
             <div className="absolute inset-5 rounded-full bg-[#d9a72d]/25 blur-3xl" />
             <div className="absolute -inset-3 rounded-full border border-[#bd8a19]/35" />
-            <div className="absolute -inset-6 rounded-full border border-[#1f4431]/15 dark:border-[#e2aa28]/20" />
-            <div className="absolute -right-5 top-10 z-10 hidden rounded-2xl border border-[#e7d39d] bg-white px-4 py-3 text-xs font-bold text-[#315740] shadow-xl shadow-[#173a29]/10 lg:block">
-              <span className="mr-2 text-[#bd8a19]">✦</span>Building with purpose
-            </div>
-            <div className="relative aspect-square rounded-full bg-gradient-to-br from-[#e9c45f] via-[#1f4431] to-[#315740] p-[5px] shadow-[0_22px_65px_rgba(31,68,49,0.22)]">
+            <div className="absolute -inset-6 rounded-full border border-[#1f4431]/15 dark:border-[#e2aa28]/20" /><div className="relative aspect-square rounded-full bg-gradient-to-br from-[#e9c45f] via-[#1f4431] to-[#315740] p-[5px] shadow-[0_22px_65px_rgba(31,68,49,0.22)]">
               <div className="h-full w-full overflow-hidden rounded-full bg-[#f7f6f0] p-2 dark:bg-[#14271b]">
                 <img src="/roysmith-bukamu.jpeg" alt="Roysmith Bukamu, Software Engineer" fetchPriority="high" className="h-full w-full rounded-full object-cover object-center transition duration-700 hover:scale-105" />
               </div>
-            </div>
-            <div className="absolute -bottom-2 -left-8 z-10 hidden rounded-2xl border border-[#e3e8df] bg-white px-4 py-3 text-xs font-bold text-[#315740] shadow-xl shadow-[#173a29]/10 sm:block">
-              <span className="mr-2 text-[#bd8a19]">✳</span>Learn · Build · Create
-            </div>
-          </div>
+            </div></div>
         </motion.div>
       </div>
     </section>
