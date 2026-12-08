@@ -38,7 +38,7 @@ export default function Footer() {
           type="button"
           onClick={scrollToTop}
           aria-label="Back to top"
-          className="group flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-4 py-2.5 text-sm font-medium text-slate-300 transition-all duration-300 hover:border-emerald-400/50 hover:bg-emerald-500/10 hover:text-emerald-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
+          className="group flex items-center gap-2 rounded-full border border-white/10 bg-white/4 px-4 py-2.5 text-sm font-medium text-slate-300 transition-all duration-300 hover:border-emerald-400/50 hover:bg-emerald-500/10 hover:text-emerald-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
         >
           Back to top
           <span
@@ -51,7 +51,7 @@ export default function Footer() {
       </div>
 
       {/* Subtle finishing line */}
-      <div className="mx-auto mt-7 h-px max-w-6xl bg-gradient-to-r from-transparent via-emerald-500/30 to-transparent" />
+      <div className="mx-auto mt-7 h-px max-w-6xl bg-linear-to-r from-transparent via-emerald-500/30 to-transparent" />
     </footer>
   );
 }

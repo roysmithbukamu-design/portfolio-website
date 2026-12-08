@@ -133,7 +133,7 @@ export default function Contact() {
 
         {/* Introduction and quick contact */}
         <div className="mb-10 grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
-          <div className="relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-7 sm:p-9 dark:border-white/10 dark:bg-white/[0.04]">
+          <div className="relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-7 sm:p-9 dark:border-white/10 dark:bg-white/4">
             <div
               aria-hidden="true"
               className="absolute -right-16 -top-16 h-48 w-48 rounded-full bg-emerald-500/10 blur-3xl"
@@ -160,7 +160,7 @@ export default function Contact() {
             </div>
           </div>
 
-          <div className="rounded-3xl border border-slate-200 bg-white p-7 sm:p-9 dark:border-white/10 dark:bg-white/[0.04]">
+          <div className="rounded-3xl border border-slate-200 bg-white p-7 sm:p-9 dark:border-white/10 dark:bg-white/4">
             <h3 className="mb-6 text-xl font-bold">Quick Contact</h3>
 
             <div className="space-y-5">
@@ -245,9 +245,9 @@ export default function Contact() {
                       ? undefined
                       : "noopener noreferrer"
                   }
-                  className={`group flex items-center gap-4 rounded-2xl border border-slate-200 bg-white p-5 transition duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-slate-900/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:border-white/10 dark:bg-white/[0.03] dark:hover:shadow-black/20 ${social.hover}`}
+                  className={`group flex items-center gap-4 rounded-2xl border border-slate-200 bg-white p-5 transition duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-slate-900/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:border-white/10 dark:bg-white/3 dark:hover:shadow-black/20 ${social.hover}`}
                 >
-                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-slate-100 transition-colors group-hover:bg-current/5 dark:bg-white/[0.06]">
+                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-slate-100 transition-colors group-hover:bg-current/5 dark:bg-white/6">
                     <Icon size={24} aria-hidden="true" />
                   </span>
 
@@ -272,7 +272,7 @@ export default function Contact() {
         </div>
 
         {/* Message form */}
-        <div className="grid gap-8 overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 sm:p-9 lg:grid-cols-[0.8fr_1.2fr] lg:gap-12 lg:p-12 dark:border-white/10 dark:bg-white/[0.04]">
+        <div className="grid gap-8 overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 sm:p-9 lg:grid-cols-[0.8fr_1.2fr] lg:gap-12 lg:p-12 dark:border-white/10 dark:bg-white/4">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.18em] text-emerald-600 dark:text-emerald-400">
               Send an enquiry

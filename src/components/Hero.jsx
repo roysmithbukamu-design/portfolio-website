@@ -19,7 +19,7 @@ export default function Hero() {
           transition={{ duration: 0.7, ease: "easeOut" }}
           className="order-2 text-center md:order-1 md:text-left"
         >
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#d8dfd6] bg-white/80 px-4 py-2 shadow-sm dark:border-white/10 dark:bg-white/[0.06]">
+          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#d8dfd6] bg-white/80 px-4 py-2 shadow-sm dark:border-white/10 dark:bg-white/6">
             <span className="relative flex h-2 w-2">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#d4a126] opacity-60" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-[#b98512]" />
@@ -50,7 +50,7 @@ export default function Hero() {
           </p>
 
           <div className="mb-9 flex flex-wrap justify-center gap-3 md:justify-start">
-            <span className="rounded-full border border-[#d8dfd6] bg-white px-4 py-2 text-sm font-medium text-[#315740] shadow-sm transition-colors dark:border-white/10 dark:bg-white/[0.04] dark:text-gray-300">Web Development</span>
+            <span className="rounded-full border border-[#d8dfd6] bg-white px-4 py-2 text-sm font-medium text-[#315740] shadow-sm transition-colors dark:border-white/10 dark:bg-white/4 dark:text-gray-300">Web Development</span>
             <span className="rounded-full border border-[#e2c77e] bg-[#fff4d5] px-4 py-2 text-sm font-medium text-[#755613] shadow-sm transition-colors dark:border-[#8d6b22]/50 dark:bg-[#e2aa28]/10 dark:text-[#f3cf70]">Artificial Intelligence</span>
           </div>
 
@@ -72,10 +72,10 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.15, ease: "easeOut" }}
           className="order-1 flex justify-center md:order-2"
         >
-          <div className="relative mx-auto w-full max-w-[260px] sm:max-w-[320px] lg:max-w-[380px]">
+          <div className="relative mx-auto w-full max-w-65 sm:max-w-[320px] lg:max-w-95">
             <div className="absolute inset-5 rounded-full bg-[#d9a72d]/25 blur-3xl" />
             <div className="absolute -inset-3 rounded-full border border-[#bd8a19]/35" />
-            <div className="absolute -inset-6 rounded-full border border-[#1f4431]/15 dark:border-[#e2aa28]/20" /><div className="relative aspect-square rounded-full bg-gradient-to-br from-[#e9c45f] via-[#1f4431] to-[#315740] p-[5px] shadow-[0_22px_65px_rgba(31,68,49,0.22)]">
+            <div className="absolute -inset-6 rounded-full border border-[#1f4431]/15 dark:border-[#e2aa28]/20" /><div className="relative aspect-square rounded-full bg-linear-to-br from-[#e9c45f] via-[#1f4431] to-[#315740] p-1.25 shadow-[0_22px_65px_rgba(31,68,49,0.22)]">
               <div className="h-full w-full overflow-hidden rounded-full bg-[#f7f6f0] p-2 dark:bg-[#14271b]">
                 <img src="/roysmith-bukamu.jpeg" alt="Roysmith Bukamu, Software Engineer" fetchPriority="high" className="h-full w-full rounded-full object-cover object-center transition duration-700 hover:scale-105" />
               </div>
