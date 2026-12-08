@@ -65,7 +65,7 @@ export default function About() {
             About <span className="text-emerald-600 dark:text-emerald-400">Me.</span>
           </h2>
 
-          <div className="mt-5 h-1 w-20 rounded-full bg-gradient-to-r from-emerald-500 to-amber-500" />
+          <div className="mt-5 h-1 w-20 rounded-full bg-linear-to-r from-emerald-500 to-amber-500" />
         </div>
 
         <div className="grid items-start gap-12 lg:grid-cols-[1.05fr_0.95fr]">
@@ -102,7 +102,7 @@ export default function About() {
               ].map((tag) => (
                 <span
                   key={tag}
-                  className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm text-slate-700 shadow-sm transition duration-300 hover:border-emerald-500/50 hover:bg-emerald-50 dark:border-white/10 dark:bg-white/[0.04] dark:text-gray-300 dark:hover:bg-emerald-500/10"
+                  className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm text-slate-700 shadow-sm transition duration-300 hover:border-emerald-500/50 hover:bg-emerald-50 dark:border-white/10 dark:bg-white/4 dark:text-gray-300 dark:hover:bg-emerald-500/10"
                 >
                   {tag}
                 </span>
@@ -119,7 +119,7 @@ export default function About() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-emerald-300 hover:shadow-lg hover:shadow-emerald-500/5 dark:border-white/10 dark:bg-white/[0.035] dark:hover:border-emerald-500/40 dark:hover:bg-white/[0.06]"
+                className="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-emerald-300 hover:shadow-lg hover:shadow-emerald-500/5 dark:border-white/10 dark:bg-white/[0.035] dark:hover:border-emerald-500/40 dark:hover:bg-white/6"
               >
                 <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl border border-emerald-400/30 bg-emerald-500/10 text-xl text-emerald-600 transition duration-300 group-hover:scale-110 group-hover:bg-emerald-500/20 dark:border-emerald-400/20 dark:text-emerald-400">
                   {item.icon}
@@ -138,7 +138,7 @@ export default function About() {
         </div>
 
         {/* Bottom identity strip */}
-        <div className="mt-14 rounded-2xl border border-slate-200 bg-gradient-to-r from-emerald-100/70 via-white to-amber-100/70 p-6 shadow-sm transition-colors duration-300 dark:border-white/10 dark:from-emerald-500/[0.08] dark:via-white/[0.025] dark:to-amber-500/[0.08] dark:shadow-none sm:p-8">
+        <div className="mt-14 rounded-2xl border border-slate-200 bg-linear-to-r from-emerald-100/70 via-white to-amber-100/70 p-6 shadow-sm transition-colors duration-300 dark:border-white/10 dark:from-emerald-500/8 dark:via-white/2.5 dark:to-amber-500/8 dark:shadow-none sm:p-8">
           <div className="grid gap-6 sm:grid-cols-3 sm:divide-x sm:divide-slate-200 dark:sm:divide-white/10">
             {stats.map((stat) => (
               <div

@@ -1,12 +1,10 @@
+
 import {
-  createContext,
   useCallback,
-  useContext,
   useEffect,
   useState,
 } from "react";
-
-const ThemeContext = createContext(null);
+import { ThemeContext } from "./theme-context.js";
 
 function getInitialTheme() {
   try {
@@ -49,14 +47,4 @@ export function ThemeProvider({ children }) {
       {children}
     </ThemeContext.Provider>
   );
-}
-
-export function useTheme() {
-  const context = useContext(ThemeContext);
-
-  if (!context) {
-    throw new Error("useTheme must be used within ThemeProvider");
-  }
-
-  return context;
 }
