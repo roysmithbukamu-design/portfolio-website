@@ -117,16 +117,16 @@ export default function Skills() {
   return (
     <section
       id="skills"
-      className="relative scroll-mt-24 overflow-hidden bg-slate-50 px-6 py-24 text-slate-900 transition-colors duration-300 dark:bg-[#080B12] dark:text-white md:py-32"
+      className="relative scroll-mt-24 overflow-hidden bg-[#f7f6f0] px-6 py-24 text-slate-900 transition-colors duration-300 dark:bg-[#10271c] dark:text-white md:py-32"
     >
       {/* Background glows */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -left-32 top-40 h-72 w-72 rounded-full bg-blue-600/10 blur-[100px]"
+        className="pointer-events-none absolute -left-32 top-40 h-72 w-72 rounded-full bg-emerald-600/10 blur-[100px]"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-32 bottom-20 h-72 w-72 rounded-full bg-violet-600/10 blur-[100px]"
+        className="pointer-events-none absolute -right-32 bottom-20 h-72 w-72 rounded-full bg-amber-600/10 blur-[100px]"
       />
 
       <div className="relative mx-auto max-w-6xl">
@@ -138,14 +138,14 @@ export default function Skills() {
           transition={{ duration: 0.6 }}
           className="mx-auto mb-14 max-w-3xl text-center md:mb-16"
         >
-          <span className="inline-flex items-center gap-2 rounded-full border border-blue-400/20 bg-blue-400/10 px-4 py-2 text-sm font-medium text-blue-700 dark:text-blue-300">
-            <span className="h-2 w-2 animate-pulse rounded-full bg-blue-400" />
+          <span className="inline-flex items-center gap-2 rounded-full border border-emerald-400/20 bg-emerald-400/10 px-4 py-2 text-sm font-medium text-emerald-700 dark:text-emerald-300">
+            <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" />
             MY TECH STACK
           </span>
 
           <h2 className="mt-6 text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl">
             Technologies Behind{" "}
-            <span className="bg-linear-to-r from-blue-500 via-cyan-500 to-violet-500 bg-clip-text text-transparent dark:from-blue-400 dark:via-cyan-300 dark:to-violet-400">
+            <span className="bg-linear-to-r from-emerald-500 via-lime-500 to-amber-500 bg-clip-text text-transparent dark:from-emerald-400 dark:via-lime-300 dark:to-amber-400">
               My Work
             </span>
           </h2>
@@ -168,13 +168,13 @@ export default function Skills() {
             <motion.article
               key={group.number}
               variants={cardVariants}
-              className="group relative overflow-hidden rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-colors duration-300 hover:border-blue-400/50 hover:shadow-lg hover:shadow-blue-500/5 dark:border-white/10 dark:bg-white/[0.035] dark:hover:bg-white/5.5 sm:p-7"
+              className="group relative overflow-hidden rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-colors duration-300 hover:border-emerald-400/50 hover:shadow-lg hover:shadow-emerald-500/5 dark:border-white/10 dark:bg-white/[0.035] dark:hover:bg-white/5.5 sm:p-7"
             >
-              <div className="absolute left-0 top-0 h-1 w-full origin-left scale-x-0 bg-linear-to-r from-blue-500 to-violet-500 transition-transform duration-300 group-hover:scale-x-100" />
+              <div className="absolute left-0 top-0 h-1 w-full origin-left scale-x-0 bg-linear-to-r from-emerald-500 to-amber-500 transition-transform duration-300 group-hover:scale-x-100" />
 
               <div className="mb-5 flex items-start justify-between gap-3">
                 <div>
-                  <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-blue-600 dark:text-blue-400">
+                  <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-emerald-600 dark:text-emerald-400">
                     CATEGORY {group.number}
                   </p>
 
@@ -199,9 +199,9 @@ export default function Skills() {
                   <div
                     key={skill.name}
                     title={`${skill.name}: ${skill.level}`}
-                    className="flex min-w-0 items-center gap-3 rounded-xl border border-slate-200 bg-slate-50 p-3 transition-all duration-300 hover:border-blue-400/40 hover:bg-blue-50 dark:border-white/[0.07] dark:bg-[#111722] dark:hover:bg-blue-500/[0.07]"
+                    className="flex min-w-0 items-center gap-3 rounded-xl border border-slate-200 bg-[#f7f6f0] p-3 transition-all duration-300 hover:border-emerald-400/40 hover:bg-emerald-50 dark:border-white/[0.07] dark:bg-[#111722] dark:hover:bg-emerald-500/[0.07]"
                   >
-                    <span className="shrink-0 text-2xl text-blue-600 dark:text-blue-400">
+                    <span className="shrink-0 text-2xl text-emerald-600 dark:text-emerald-400">
                       {skill.icon}
                     </span>
 
@@ -230,7 +230,7 @@ export default function Skills() {
           className="mt-16 md:mt-20"
         >
           <div className="mb-8 text-center">
-            <p className="text-sm font-medium uppercase tracking-[0.2em] text-blue-600 dark:text-blue-400">
+            <p className="text-sm font-medium uppercase tracking-[0.2em] text-emerald-600 dark:text-emerald-400">
               Beyond the Code
             </p>
 
@@ -252,9 +252,9 @@ export default function Skills() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.15 }}
                 transition={{ duration: 0.45, delay: index * 0.1 }}
-                className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-violet-400/50 dark:border-white/10 dark:bg-white/[0.035]"
+                className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-amber-400/50 dark:border-white/10 dark:bg-white/[0.035]"
               >
-                <span className="inline-flex h-11 min-w-11 items-center justify-center rounded-xl border border-violet-400/30 bg-violet-500/10 px-3 font-mono text-sm font-bold text-violet-700 dark:border-violet-400/20 dark:text-violet-300">
+                <span className="inline-flex h-11 min-w-11 items-center justify-center rounded-xl border border-amber-400/30 bg-amber-500/10 px-3 font-mono text-sm font-bold text-amber-700 dark:border-amber-400/20 dark:text-amber-300">
                   {concept.abbreviation}
                 </span>
 
@@ -266,7 +266,7 @@ export default function Skills() {
                   {concept.description}
                 </p>
 
-                <p className="mt-5 text-xs font-medium text-violet-700 dark:text-violet-300">
+                <p className="mt-5 text-xs font-medium text-amber-700 dark:text-amber-300">
                   Currently developing
                 </p>
               </motion.article>
@@ -280,9 +280,9 @@ export default function Skills() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.6 }}
-          className="mt-14 rounded-2xl border border-blue-400/20 bg-linear-to-r from-blue-100/70 via-white to-violet-100/70 p-6 text-center transition-colors duration-300 dark:border-blue-400/15 dark:from-blue-500/8 dark:via-transparent dark:to-violet-500/8 md:p-8"
+          className="mt-14 rounded-2xl border border-emerald-400/20 bg-linear-to-r from-emerald-100/70 via-white to-amber-100/70 p-6 text-center transition-colors duration-300 dark:border-emerald-400/15 dark:from-emerald-500/8 dark:via-transparent dark:to-amber-500/8 md:p-8"
         >
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-700 dark:text-blue-300">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-emerald-700 dark:text-emerald-300">
             Always Learning
           </p>
 

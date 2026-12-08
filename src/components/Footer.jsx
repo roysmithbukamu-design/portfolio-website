@@ -9,7 +9,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="mt-20 border-t border-white/10 bg-[#080B12] px-6 py-7 text-white">
+    <footer className="mt-20 border-t border-white/10 bg-[#173a29] px-6 py-7 text-white">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-5 sm:flex-row">
         {/* Brand identity */}
         <a
@@ -19,13 +19,13 @@ export default function Footer() {
             scrollToTop();
           }}
           aria-label="RoysmithDev - Back to top"
-          className="group text-lg font-bold tracking-tight outline-none focus-visible:ring-2 focus-visible:ring-blue-400 rounded"
+          className="group text-lg font-bold tracking-tight outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 rounded"
         >
           <span className="text-white">Roysmith</span>
-          <span className="text-blue-400 transition-colors group-hover:text-blue-300">
+          <span className="text-emerald-400 transition-colors group-hover:text-emerald-300">
             Dev
           </span>
-          <span className="text-blue-400">.</span>
+          <span className="text-emerald-400">.</span>
         </a>
 
         {/* Copyright */}
@@ -38,7 +38,7 @@ export default function Footer() {
           type="button"
           onClick={scrollToTop}
           aria-label="Back to top"
-          className="group flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-4 py-2.5 text-sm font-medium text-slate-300 transition-all duration-300 hover:border-blue-400/50 hover:bg-blue-500/10 hover:text-blue-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
+          className="group flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-4 py-2.5 text-sm font-medium text-slate-300 transition-all duration-300 hover:border-emerald-400/50 hover:bg-emerald-500/10 hover:text-emerald-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
         >
           Back to top
           <span
@@ -51,7 +51,7 @@ export default function Footer() {
       </div>
 
       {/* Subtle finishing line */}
-      <div className="mx-auto mt-7 h-px max-w-6xl bg-gradient-to-r from-transparent via-blue-500/30 to-transparent" />
+      <div className="mx-auto mt-7 h-px max-w-6xl bg-gradient-to-r from-transparent via-emerald-500/30 to-transparent" />
     </footer>
   );
 }

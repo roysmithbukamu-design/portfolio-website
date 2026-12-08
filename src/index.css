@@ -5,17 +5,23 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
 }
 
 body {
   margin: 0;
-  background: #f8fafc;
-  color: #0f172a;
+  background: #f7f6f0;
+  color: #173a29;
   font-family: Inter, sans-serif;
   transition: background-color 300ms ease, color 300ms ease;
 }
 
 html.dark body {
-  background: #0a0a0a;
-  color: white;
+  background: #101d16;
+  color: #f7f6f0;
+}
+
+::selection {
+  background: #e2aa28;
+  color: #173a29;
 }
